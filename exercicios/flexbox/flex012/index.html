@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexble Box</title>
+    <style>
+        div.conteiner {
+            background-color: lightsalmon;
+            display: flex;
+            flex-flow: row nowrap;
+            margin-bottom: 20px;
+        }
+        div.item {
+            background-color: aquamarine;
+            border: 1px solid black;
+
+            height: 70px;
+            flex-basis: 200px;
+        }
+        div#cxA {
+            flex-shrink: 1;
+            flex-grow: 0;
+        }
+        div#cxB {
+            flex-shrink: 2;
+            flex-grow: 2;
+        }
+        div#cxC {
+            flex-shrink: 4;
+            flex-grow: 2;
+        }
+    </style>
+</head>
+<body>
+    <div class="conteiner">
+        <div class="item" id="cxA">A</div>
+        <div class="item" id="cxB">B</div>
+        <div class="item" id="cxC">C</div>
+    </div>
+
+    <div class="conteiner">
+        <div class="item" style="flex-shrink: 1;">A</div>
+        <div class="item" style="flex-shrink: 0;">B</div>
+        <div class="item" style="flex-shrink: 2;">C</div>
+    </div>
+
+    <div class="conteiner">
+        <div class="item" style="flex-grow: 1;">A</div>
+        <div class="item" style="flex-grow: 2;">B</div>
+        <div class="item" style="flex-grow: 6;">C</div>
+    </div>
+</body>
+</html>
